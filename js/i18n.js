@@ -1101,6 +1101,32 @@ Object.assign(translations.en, {"case_samu_alt": "SAMU 192 app interface", "case
 Object.assign(translations.pt, {"future_menu_aria": "Menu de navegação", "future_connected": "PRODUTO / SISTEMAS / CONEXÕES", "future_engineering": "Engenharia que conecta."});
 Object.assign(translations.en, {"future_menu_aria": "Navigation menu", "future_connected": "PRODUCT / SYSTEMS / CONNECTIONS", "future_engineering": "Engineering that connects."});
 
+// Forward Deployed Engineering positioning.
+Object.assign(translations.pt, {
+    gb_hero_eyebrow: 'Glauber Barcelos · Forward Deployed Engineer',
+    gb_hero_title: 'Do desafio de negócio à solução em produção.',
+    gb_hero_lead: 'Atuo junto à sua equipe para entender o contexto, definir o produto e construir soluções digitais e IA que resolvam problemas reais.',
+    about_visual_role: 'Forward Deployed Engineer',
+    about_p1: 'Sou Glauber Barcelos, Forward Deployed Engineer e ex-founder de startup. Reúno mais de 20 anos de experiência em engenharia de software e uma trajetória na concepção de produtos digitais.',
+    fde_title: 'O que faz um Forward Deployed Engineer?',
+    fde_intro: 'Um Forward Deployed Engineer (FDE) trabalha próximo ao cliente para transformar desafios reais em soluções tecnológicas em uso. Une descoberta, visão de produto e engenharia, acompanhando o caminho da definição do problema à entrega.',
+    fde_context_title: 'Entender o contexto', fde_context_copy: 'Converso com as pessoas envolvidas, investigo processos e identifico o problema que vale resolver.',
+    fde_product_title: 'Pensar como founder', fde_product_copy: 'Minha experiência como founder e na concepção de produtos ajuda a conectar necessidades, prioridades e decisões de negócio.',
+    fde_delivery_title: 'Construir junto', fde_delivery_copy: 'Desenho e implemento a solução com a equipe, da primeira versão à implantação e evolução, conforme o escopo combinado.'
+});
+Object.assign(translations.en, {
+    gb_hero_eyebrow: 'Glauber Barcelos · Forward Deployed Engineer',
+    gb_hero_title: 'From business challenge to solution in production.',
+    gb_hero_lead: 'I work alongside your team to understand the context, define the product and build digital and AI solutions for real problems.',
+    about_visual_role: 'Forward Deployed Engineer',
+    about_p1: 'I am Glauber Barcelos, a Forward Deployed Engineer and former startup founder. I bring over 20 years of software engineering experience and a background in conceiving digital products.',
+    fde_title: 'What does a Forward Deployed Engineer do?',
+    fde_intro: 'A Forward Deployed Engineer (FDE) works closely with customers to turn real challenges into technology people use. The role combines discovery, product thinking and engineering, from defining the problem through delivery.',
+    fde_context_title: 'Understand the context', fde_context_copy: 'I talk to the people involved, investigate workflows and identify the problem worth solving.',
+    fde_product_title: 'Think like a founder', fde_product_copy: 'My experience as a founder and in product conception helps connect needs, priorities and business decisions.',
+    fde_delivery_title: 'Build together', fde_delivery_copy: 'I design and implement the solution with your team, from the first version through deployment and evolution, according to the agreed scope.'
+});
+
 function detectLang() {
     let saved;
     try { saved = localStorage.getItem('gb_lang'); } catch {}
