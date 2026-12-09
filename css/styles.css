@@ -917,3 +917,14 @@ picture { display: contents; }
 @media (max-width: 700px) {
     .portfolio-next .brand-logo { width: 128px; }
 }
+
+/* Forward deployed engineering: explanation and approach. */
+.fde-section { background: var(--ink); }
+.fde-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(40px, 8vw, 110px); }
+.fde-layout h2 { max-width: 16ch; font-size: clamp(2.2rem, 4vw, 4rem); line-height: 1.08; }
+.fde-intro { max-width: 60ch; margin-top: 24px; color: var(--text-soft); font-size: 1rem; line-height: 1.7; }
+.fde-approach { border-top: 1px solid var(--line); }
+.fde-approach > div { padding: 22px 0; border-bottom: 1px solid var(--line); }
+.fde-approach h3 { font-size: 1.15rem; margin-bottom: 8px; }
+.fde-approach p { color: var(--text-soft); line-height: 1.65; margin: 0; }
+@media (max-width: 767px) { .fde-layout { grid-template-columns: 1fr; gap: 30px; } }
